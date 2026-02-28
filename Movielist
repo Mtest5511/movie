@@ -1,0 +1,18 @@
+{
+    "The Dark Knight": {
+        "genre": "Action",
+        "director": "Christopher Nolan",
+        "release_date": "2008",
+        "actors": [
+            "Christian Bale,Heath Ledge,Aaron Eckhart"
+        ]
+    },
+    "Inception": {
+        "genre": "Sci-Fi",
+        "director": "Christopher Nolan",
+        "release_date": "2010",
+        "actors": [
+            "Leonardo DiCaprio,Joseph Gordon-Levitt,Ellen Page"
+        ]
+    }
+}
